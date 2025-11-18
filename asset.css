@@ -1,0 +1,54 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+body{
+    display: flex;   /*  to display the things side by side */
+    align-items: center;
+    justify-content: center;
+    
+    
+}
+.calculator{
+    height: auto;
+    width: 240px;
+    display: grid;   /* we use this for divide the space into equal parts  */
+    grid-template-columns: repeat(5,1fr);   /*  to display the calculator how many coloums we want  */  
+    padding: 15px;
+    gap: 5px;
+ border: 3px solid black;
+ border-radius: 12px;
+ background-color: black;
+ 
+}
+button{
+  height: 50px;
+  font-size: 20px;
+  border: none;
+  padding: 10px;
+  color: rgb(65, 63, 63);
+  border-radius: 3px;
+ 
+
+}
+button:hover{
+    background-color:aquamarine;
+    transform: scale(1.0);
+    transition: 0.2s;
+}
+button:active{
+    background-color: black;
+}
+input{
+    height: 50px;
+    font-size: 12px;
+    padding: 10px;
+}
+#display{
+  grid-column: span 5;   /*  by taking the entire space with 5  */
+    display: flex;
+    align-items: end;
+    flex-direction: column;
+}
